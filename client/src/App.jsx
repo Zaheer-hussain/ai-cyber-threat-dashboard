@@ -23,7 +23,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/threat/analyze",
+        "https://ai-cyber-threat-backend.onrender.com/api/threat/analyze",
         {
           method: "POST",
           headers: {
